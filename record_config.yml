@@ -1,0 +1,10 @@
+module_settings:
+  time_zone: 'Asia/Taipei'  # 設定時區 (例如：Asia/Taipei) 參考 https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+  time_name: 'Local Time'   # 時區名稱
+messages:
+  join_message: 'joined:'   # 加入訊息
+  leave_message: 'left:'    # 離開訊息
+  start: 'Voice logging is enabled, outputting to channel: {channel.mention}'   # 啟用訊息
+  stop: 'Voice logging has been disabled'                                       # 關閉訊息
+  not_enabled: 'Voice logging is not currently enabled for this server'         # 尚未啟用訊息
+  error_msg: 'Please use `record on [#channel]` or `record off`'                # 指令錯誤訊息
